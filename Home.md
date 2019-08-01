@@ -41,12 +41,14 @@ $id_user = $magnusBilling->getId('user', 'root', 'username', '24785');
 ```
 
 Now you know the 24785 Id, so, set the filter
-`
+```php
+<?php
 $magnusBilling->setFilter('id_user', $id_user, 'eq');
-`
+```
 and execute the read method
-`
+```php
+<?php
 $calls = $magnusBilling->read('call', 'root', 1);
-`
+```
 
 On $calls variable you receive the calls from user 24785 page 1.
