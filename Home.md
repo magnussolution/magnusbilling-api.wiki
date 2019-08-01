@@ -3,14 +3,13 @@ Welcome to the magnusbilling-api-php wiki!
 
 How use setFilter method.
 
-`
-require_once "vendor/autoload.php";
-use magnusbilling\api\magnusBilling;
-$magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');
-$magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling URL
+`require_once "vendor/autoload.php";`
+`use magnusbilling\api\magnusBilling;`
+`$magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');`
+`$magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling URL`
 
-`$magnusBilling->setFilter('credit', '10', 'gt', 'numeric');
-`
+`$magnusBilling->setFilter('credit', '10', 'gt', 'numeric');`
+
 
 This method has 4 variables.
 
