@@ -3,16 +3,18 @@ Welcome to the magnusbilling-api-php wiki!
 
 How use setFilter method.
 
-`require_once "vendor/autoload.php";`
+```php
+<?php
+require_once "vendor/autoload.php";
 
-`use magnusbilling\api\magnusBilling;`
+use magnusbilling\api\magnusBilling;
 
-`$magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');`
+$magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');
 
-`$magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling URL`
+$magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling URL
 
-`$magnusBilling->setFilter('credit', '10', 'gt', 'numeric');`
-
+$magnusBilling->setFilter('credit', '10', 'gt', 'numeric');
+```
 
 This method has 4 variables.
 
@@ -33,7 +35,10 @@ Find details from user 24785.
 Get calls from user 24785
 The modulo call, need id_user, if you not know the 24785 id you can find the id with this method
 
-`$id_user = $magnusBilling->getId('user', 'root', 'username', '24785');`
+```php
+<?php
+$id_user = $magnusBilling->getId('user', 'root', 'username', '24785');
+```
 
 Now you know the 24785 Id, so, set the filter
 `
