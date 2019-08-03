@@ -22,6 +22,8 @@ $magnusBilling->setFilter('credit', '50', 'lt', 'numeric');
 
 //execute the read method
 $result = $magnusBilling->read('user', 'magnus', 1);
+
+print($result);
 ```
 
 This method has 4 variables.
