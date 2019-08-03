@@ -13,7 +13,15 @@ $magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');
 
 $magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling URL
 
+//set filter to find data that have credit > 10, type numeric.
 $magnusBilling->setFilter('credit', '10', 'gt', 'numeric');
+//you can set multiple filter: ex
+$magnusBilling->setFilter('credit', '50', 'lt', 'numeric');
+
+//above filter will find per credit > 10 and < 50
+
+//execute the read method
+$result = $magnusBilling->read('user', 'magnus', 1);
 ```
 
 This method has 4 variables.
@@ -43,4 +51,3 @@ Comparison available:
 * eq = eq
 * lt = Less than
 * gt = Great than
-
