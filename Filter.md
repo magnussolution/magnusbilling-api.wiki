@@ -20,8 +20,8 @@ $magnusBilling->setFilter('credit', '50', 'lt', 'numeric');
 
 //above filter will find per credit > 10 and < 50
 
-//execute the read method
-$result = $magnusBilling->read('user', 'magnus', 1);
+//execute the read method on user medule
+$result = $magnusBilling->read('user', 1);
 
 print($result);
 ```
