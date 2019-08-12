@@ -13,14 +13,19 @@ $magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling U
 $id_user = $magnusBilling->getId('user', 'username', '24320');
 
 /*
-The method create need 2 data, the modue and the fields, the fields need be an array().
+On the create method you can send the data to create the user, all data is optional.
 */
-$result = $magnusBilling->create('refill', [
+
+//Send especific data
+$result = $magnusBilling->create([
       'id_user' => $id_user, 
       'credit' => 10, 
       'payment' => 1, 
       'description' => 'Try insert 10 credit to user 24320 from API'
     ]);
+
+//OR
+$result = $magnusBilling->create();
 
 print_r($result);
 ```
