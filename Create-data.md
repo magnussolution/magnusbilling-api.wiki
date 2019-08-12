@@ -1,7 +1,7 @@
 Create new refill to user 24320.
 
 ```php
-
+<?php
 require_once "vendor/autoload.php";
 
 use magnusbilling\api\magnusBilling;
