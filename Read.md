@@ -15,8 +15,6 @@ $id_user = $magnusBilling->getId('user', 'username', '24320');
 //set the filter to get calls from $id_user
 $magnusBilling->setFilter('id_user', $id_user, 'eq', 'numeric');
 
-$magnusBilling->setFilter('id_user', $id_user, 'eq', 'numeric');
-
 /*
 On read method, the second parameter is the page, 
 1 is the last 25 data, 2 is the next page.
