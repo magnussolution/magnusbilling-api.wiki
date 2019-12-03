@@ -17,7 +17,7 @@ On the create method you can send the data to create the user, all data is optio
 */
 
 //Send especific data
-$result = $magnusBilling->create([
+$result = $magnusBilling->create('refill',[
       'id_user' => $id_user, 
       'credit' => 10, 
       'payment' => 1, 
