@@ -1,4 +1,4 @@
-Create new refill to user 24320.
+Create a new user
 
 ```php
 <?php
@@ -9,11 +9,8 @@ use magnusbilling\api\magnusBilling;
 $magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');
 $magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling URL
 
-//get ID for username 24320 
-$id_user = $magnusBilling->getId('user', 'username', '24320');
-
 /*
-The method create need 2 data, the modue and the fields, the fields need be an array().
+The method create need 2 data, the module and the fields, the fields need to be an array().
 */
 
 //All parameters are optionals.
