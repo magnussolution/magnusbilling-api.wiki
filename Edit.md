@@ -14,7 +14,7 @@ $magnusBilling->public_url = "http://1.1.1.1/mbilling"; // Your MagnusBilling UR
 //get ID for username 24320 
 $id_user = $magnusBilling->getId('user', 'username', '24320');
 
-$result = $magnusBilling->update('user', [
+$result = $magnusBilling->update('user',$id_user, [
       'lastname' => 'My new Lastname',
       'firstname' => 'My new Firstname',
     ]);
