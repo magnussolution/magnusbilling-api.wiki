@@ -11,7 +11,7 @@ use magnusbilling\api\magnusBilling;
 
 $magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');
 
-$magnusBilling->public_url = "http://1.1.1.1/mbilling/"; // Your MagnusBilling URL
+$magnusBilling->public_url = "http://1.1.1.1/mbilling"; // Your MagnusBilling URL
 
 //set filter to find data that have credit > 10, type numeric.
 $magnusBilling->setFilter('credit', '10', 'gt', 'numeric');
