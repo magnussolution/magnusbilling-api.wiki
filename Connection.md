@@ -17,7 +17,7 @@ use magnusbilling\api\magnusBilling;
 $magnusBilling             = new MagnusBilling('API KEY', 'SECRET KEY');
 
 // Your MagnusBilling URL
-$magnusBilling->public_url = "http://1.1.1.1/mbilling/"; 
+$magnusBilling->public_url = "http://1.1.1.1/mbilling"; 
 
 
 ```
