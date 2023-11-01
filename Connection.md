@@ -1,12 +1,12 @@
-After installing the API you can connect on MagnusBilling.
+After installing the API, you can establish a connection with MagnusBilling.
 
-First of all, you need to create the API credentials on MagnusBilling. Menu Configuration, sub-menu API.
+To begin, it is essential to generate API credentials within the MagnusBilling interface. Navigate to the "Configuration" menu and select the "API" sub-menu.
 
-You can create an API key to admin or to any other user. The API uses the user group permissions, and you'll only access the modules and actions that the user have permission.
+Here, you have the option to create an API key for administrative purposes or assign one to any other user. The API key operates in alignment with user group permissions, ensuring that you will only gain access to modules and actions authorized for the user in question.
 
 ![magnusbilling API](https://magnusbilling.org/images/api_access.png)
 
-Is very recommendation restrict API access by IP. 
+It is highly recommended to implement IP restrictions to enhance API security. 
 
 ```php
 <?php
